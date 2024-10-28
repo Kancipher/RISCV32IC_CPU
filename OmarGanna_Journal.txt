@@ -1,0 +1,15 @@
+10/25/2024 - Worked On a part of the Control Unit module, added the missing Formats that were not covered in the lab.
+
+10/25/2024 - Started implementing the Branch Control Unit module.
+
+10/26/2024 - Updated the Data memory to be able to handle The different store and load, SH for example.
+
+10/27/2024 - Worked on the CPU module. Integrated all the modules together and made sure that most of the instructions are correctly working.
+
+10/28/2024 - Worked on fixing the bugs that appeared when running the test cases.
+
+10/28/2024 - Wrote one testcase to test our program.
+
+
+
+
